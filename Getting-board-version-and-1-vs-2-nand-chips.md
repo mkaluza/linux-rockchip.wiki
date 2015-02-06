@@ -19,11 +19,13 @@ Hi
 
 which probably means 2 nands whereas it'll have only "No.1..." for only 1 nand dev. Looking through kernel sources I've found this:
 
-```/*
+```
+/*
 v1.0 : ignore
 v1.1 : rk610 lvds + rk610 codec + MT5931_MT6622 + light photoresistor + adc/cw2015
 v1.2 : lvds + rt5631 + M500 + us5151 + adc
-*/```
+*/
+```
 
 here:
 
