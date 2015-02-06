@@ -1,0 +1,1 @@
+I'll place there all the information I gather on Pipo M9 Max tablet (aka Modecom IPS X4+)
